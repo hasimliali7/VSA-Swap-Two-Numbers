@@ -1,0 +1,7 @@
+a = int(input("Reqem elave edin: "))
+b = int(input("Reqem elave edin: "))
+c=0
+c=a
+a=b
+b=c
+print(a, "\n", b)
